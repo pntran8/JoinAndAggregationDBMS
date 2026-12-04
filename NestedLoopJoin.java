@@ -59,7 +59,9 @@ public class NestedLoopJoin {
                 try (BufferedReader brB = Files.newBufferedReader(fileB)) {
                     String line;
                     while ((line = brB.readLine()) != null) {
-                        if (line.isBlank()) continue;
+                        if (line.isBlank()) {
+                            continue;
+                        }
                         for (Record b : parseLine(line)) {
                             for (Record a : blockA) {
                                 if (a.getRandV() > b.getRandV()) {
