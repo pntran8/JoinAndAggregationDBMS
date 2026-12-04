@@ -1,7 +1,16 @@
-Hash-Based Join:
-- “SELECT A.Col1, A.Col2, B.Col1, B.Col2 FROM A, B WHERE A.RandomV = B.RandomV”
-1. build a hash table on Dataset A. 50 buckets
-- hashing of each rec to determine the corresponding bucket should be based on the join col
-- make a loop to read Dataset B file by file and record by record
--- for each record 'r', apply the same hash function on the join col to konw which bucket you should check from dataset A
-- 
+Phuong Tran
+90107688
+
+# Section I: How to Compile
+For Section 2 (Building Hash-Based Join), run `java HashJoin.java`
+For Section 3 (Building Block-Level Nested-Loop Join), run `java NestedLoopJoin.java`
+
+I am using Java version 27
+
+# Section II: Working Parts
+All are working
+
+# Section III: Design Decisions
+For Section 2 (Building Hash-Based Join), I decided to leave the records in each bucket unsorted, which meant I had to loop through each bucket to find matching A's and B's matching RandomV.
+
+I also added a command to print out which SELECT statement was ran as well. There is no user input involved in this.

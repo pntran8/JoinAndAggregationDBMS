@@ -93,6 +93,7 @@ public class HashJoin {
         long end = System.currentTimeMillis();
 
         System.out.println(output);
+        System.out.println(cmd + ":");
         System.out.println("Execution time: " + (end - start) + " ms.");
         
     }
