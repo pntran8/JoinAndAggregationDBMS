@@ -1,9 +1,16 @@
-Phuong Tran
+Phuong Tran  
 90107688
 
 # Section I: How to Compile
 For Section 2 (Building Hash-Based Join), run `java HashJoin.java`
+
 For Section 3 (Building Block-Level Nested-Loop Join), run `java NestedLoopJoin.java`
+
+For Section 4 (Hash-Based Aggregation), run `java HashBasedAggregation.java`, then input one of these four commands:
+- SELECT Col2, SUM(RandomV) FROM A GROUP BY Col2
+- SELECT Col2, SUM(RandomV) FROM B GROUP BY Col2
+- SELECT Col2, AVG(RandomV) FROM A GROUP BY Col2
+- SELECT Col2, AVG(RandomV) FROM B GROUP BY Col2
 
 I am using Java version 27
 
