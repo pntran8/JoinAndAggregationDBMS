@@ -1,0 +1,7 @@
+Hash-Based Join:
+- “SELECT A.Col1, A.Col2, B.Col1, B.Col2 FROM A, B WHERE A.RandomV = B.RandomV”
+1. build a hash table on Dataset A. 50 buckets
+- hashing of each rec to determine the corresponding bucket should be based on the join col
+- make a loop to read Dataset B file by file and record by record
+-- for each record 'r', apply the same hash function on the join col to konw which bucket you should check from dataset A
+- 
