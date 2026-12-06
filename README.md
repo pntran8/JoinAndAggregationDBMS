@@ -11,8 +11,9 @@ For Section 4 (Hash-Based Aggregation), run `java HashBasedAggregation.java`, th
 - SELECT Col2, SUM(RandomV) FROM B GROUP BY Col2
 - SELECT Col2, AVG(RandomV) FROM A GROUP BY Col2
 - SELECT Col2, AVG(RandomV) FROM B GROUP BY Col2
+For this section, you can only run one command at a time.
 
-I am using Java version 27
+I am using Java version 27.
 
 # Section II: Working Parts
 All are working

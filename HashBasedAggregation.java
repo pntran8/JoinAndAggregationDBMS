@@ -103,7 +103,7 @@ public class HashBasedAggregation {
             if (func.equals("SUM")) {
                 output.append(agg[0]); //append the sum
             } else if (func.equals("AVG")) {
-                output.append(agg[0]/agg[1]); //append the output
+                output.append((double)agg[0]/agg[1]); //append the output
             }
 
             output.append("\n");
