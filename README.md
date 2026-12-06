@@ -22,3 +22,5 @@ All are working
 For Section 2 (Building Hash-Based Join), I decided to leave the records in each bucket unsorted, which meant I had to loop through each bucket to find matching A's and B's matching RandomV.
 
 I also added a command to print out which SELECT statement was ran as well. There is no user input involved in this.
+
+Section 4 is different, because there is user input. The user runs 'java HashBasedAggregation.java' then pastes in one of the 4 commands above. That command will run , then the program will end. So to run another command, the user must run 'java HashBasedAggregation.java' again with the new command.
